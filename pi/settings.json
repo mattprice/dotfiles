@@ -1,20 +1,24 @@
 {
-  "lastChangelogVersion": "1.5.1",
-  "selfUpdateCommand": ["mise", "up", "-g", "npm:{packageName}"],
+  "lastChangelogVersion": "1.8.0",
+  "selfUpdateCommand": [
+    "mise",
+    "up",
+    "-g",
+    "npm:{packageName}"
+  ],
   "theme": "catppuccin-mocha",
   "tuiMode": "fullscreen",
   "defaultProvider": "openai",
   "defaultModel": "gpt-6.1-terra",
   "enabledModels": [
-    "openai/gpt-6-luna",
-    "openai/gpt-6.1-terra",
-    "openai/gpt-6.1-sol"
+    "openai/gpt-6.2-sol",
+    "openai/gpt-6.2-astra"
   ],
   "defaultThinkingLevel": "medium",
   "modelThinkingLevels": {
     "openai/gpt-6-luna": "xhigh",
     "openai/gpt-6.1-terra": "low",
-    "openai/gpt-6.1-sol": "low"
+    "openai/gpt-6.2-sol": "low"
   },
   "defaultTools": [
     "+codemode"
@@ -24,9 +28,7 @@
   "quietStartup": true,
   "showHardwareCursor": true,
   "packages": [
-    "npm:pi-simplify",
     "npm:@juicesharp/rpiv-ask-user-question",
-    "git:github.com/earendil-works/pi-review",
     "npm:pi-compact-tools"
   ],
 }

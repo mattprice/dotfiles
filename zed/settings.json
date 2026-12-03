@@ -69,16 +69,10 @@
     "thinking_display": "always_collapsed",
     "favorite_models": [
       {
-        "provider": "openai",
-        "model": "gpt-6-luna",
+        "provider": "openai-subscribed",
+        "model": "gpt-6.2-sol",
         "enable_thinking": true,
-        "effort": "xhigh",
-      },
-      {
-        "provider": "openai",
-        "model": "gpt-6.1-sol",
-        "enable_thinking": true,
-        "effort": "low",
+        "effort": "medium",
       },
     ],
     "tool_permissions": {
@@ -92,9 +86,9 @@
     "dock": "right",
     "default_profile": "write",
     "default_model": {
-      "effort": "low",
-      "provider": "openai",
-      "model": "gpt-6.1-sol",
+      "effort": "medium",
+      "provider": "openai-subscribed",
+      "model": "gpt-6.2-sol",
       "enable_thinking": true,
     },
   },
