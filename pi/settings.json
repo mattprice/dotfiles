@@ -9,16 +9,14 @@
   "theme": "catppuccin-mocha",
   "tuiMode": "fullscreen",
   "defaultProvider": "openai",
-  "defaultModel": "gpt-6.1-terra",
+  "defaultModel": "gpt-6.2-sol",
   "enabledModels": [
     "openai/gpt-6.2-sol",
     "openai/gpt-6.2-astra"
   ],
   "defaultThinkingLevel": "medium",
   "modelThinkingLevels": {
-    "openai/gpt-6-luna": "xhigh",
-    "openai/gpt-6.1-terra": "low",
-    "openai/gpt-6.2-sol": "low"
+    "openai/gpt-6-luna": "high"
   },
   "defaultTools": [
     "+codemode"

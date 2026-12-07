@@ -66,7 +66,16 @@
 
   // Zed Settings
   "agent": {
+    "commit_message_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6-luna",
+      "enable_thinking": false
+    },
     "thinking_display": "always_collapsed",
+    "sandbox_permissions": {
+      "network_hosts": ["registry.npmjs.org", "developer.mozilla.org"],
+      "write_paths": ["/tmp", "/Users/mattprice/Library/pnpm/"],
+    },
     "favorite_models": [
       {
         "provider": "openai-subscribed",
